@@ -201,10 +201,10 @@ input[type=range]:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 5px rgba(
 
 /* portfolio */
 #portfolio{background:var(--ink2)}
-.port{display:grid;grid-template-columns:repeat(12,1fr);gap:22px;align-items:end}
+.port{display:grid;grid-template-columns:repeat(12,1fr);gap:22px;align-items:start}
 .pi{position:relative;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;background:var(--panel);aspect-ratio:4/3.4}
-.pi:nth-child(1){grid-column:1/8;aspect-ratio:4/4.6}.pi:nth-child(1) img{object-position:center 66%}
-.pi:nth-child(2){grid-column:8/13;aspect-ratio:4/5.3;margin-bottom:60px}
+.pi:nth-child(1){grid-column:1/7;aspect-ratio:4/5}.pi:nth-child(1) img{object-position:center 62%}
+.pi:nth-child(2){grid-column:7/13;aspect-ratio:4/5}
 .pi img{width:100%;height:100%;object-fit:cover;object-position:center 58%;transition:transform 1.2s var(--ease),filter .6s;filter:saturate(.9) brightness(.9)}
 .pi:hover img{transform:scale(1.05);filter:none}
 .pi::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(10,9,7,.9));pointer-events:none}
@@ -328,7 +328,7 @@ footer .copy{width:100%;font-size:.74rem;color:var(--faint);letter-spacing:.05em
   .menu-open{overflow:hidden}
   .sticky{display:block}
   .port{grid-template-columns:1fr}
-  .pi:nth-child(1),.pi:nth-child(2){grid-column:auto;margin:0;aspect-ratio:4/3.3}.pi:nth-child(1){aspect-ratio:4/4.4}
+  .pi:nth-child(1),.pi:nth-child(2){grid-column:auto;margin:0;aspect-ratio:4/4.6}
 }
 @media (max-width:620px){
   .wrap{width:calc(100% - 36px)}
@@ -401,12 +401,6 @@ footer .copy{width:100%;font-size:.74rem;color:var(--faint);letter-spacing:.05em
   </div>
 </section>
 
-<div class="ticker" aria-hidden="true">
-  <div class="ticker-track">
-    <span>Private Lending</span><span>Property Management</span><span>Investment Consulting</span><span>Development Partnerships</span><span>DTL Lawrenceville</span><span>Atlanta Metro</span>
-    <span>Private Lending</span><span>Property Management</span><span>Investment Consulting</span><span>Development Partnerships</span><span>DTL Lawrenceville</span><span>Atlanta Metro</span>
-  </div>
-</div>
 
 <!-- SERVICES -->
 <section id="services">
